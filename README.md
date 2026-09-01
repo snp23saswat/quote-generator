@@ -1,16 +1,39 @@
-# React + Vite
+# Quote Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React + Vite app that displays random quotes.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** React 18
+- **Build tool:** Vite
+- **Linting:** ESLint
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18+ recommended) and npm
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/snp23saswat/quote-generator.git
+cd quote-generator
+npm install
+npm run dev
+```
+
+### Other scripts
+
+```bash
+npm run build     # production build
+npm run preview   # preview the production build locally
+npm run lint      # run ESLint
+```
+
+## ⚠️ Heads-up
+
+`index.html` references `/src/main.jsx` as the app's entry point, but the `src/` folder doesn't appear to be pushed to this repository — only `package.json`, `index.html`, and config files are present. It's likely `src/` is being ignored by `.gitignore` (a common accidental default from some Vite templates/boilerplates) or just wasn't committed. Worth checking `git status` locally and re-pushing the source folder so the app actually builds/runs from a fresh clone.
+
+## Notes
+
+> Add a short description of what the quote generator actually does (e.g. quote source/API, categories, "new quote" button, share/copy feature) once you're back in the code.
